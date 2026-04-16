@@ -1,0 +1,13 @@
+{
+  "name": "tech-digest-bun",
+  "type": "module",
+  "scripts": {
+    "start": "bun src/index.ts"
+  },
+  "dependencies": {
+    "rss-parser": "^3.13.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0"
+  }
+}
